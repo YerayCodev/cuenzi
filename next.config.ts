@@ -1,9 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Renderizado dinámico tradicional: las páginas leen la sesión del usuario
+  // en cada petición, sin necesidad de Cache Components.
   turbopack: {
     rules: {
       "*.css": {

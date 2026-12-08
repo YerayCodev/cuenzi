@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Archivos de extensiones del editor, no son parte de la app.
+    ".github/**",
   ]),
 ]);
 
